@@ -24,7 +24,7 @@ class Pranav:
         "Infra"    : ["Azure AKS", "Kubernetes", "Docker"],
         "Languages": ["Python", "JavaScript", "SQL", "Java"],
     }
-    currently  = "Contributing to LangChain open source · Targeting SWE internships"
+    currently  = "AI/Backend Intern @ Livsyt · Targeting SWE internships"
     ask_me     = "LLM pipelines · agentic architectures · production FastAPI design"
 ```
 
@@ -51,10 +51,13 @@ class Pranav:
 
 ## 💼 Experience
 
-**Backend Engineering Intern — UTMverse** *(2024)*
+**AI/Backend Intern — Livsyt** *(Jul 2026 – Present)*
+> Working on an OpenCV-based construction-site monitoring platform, plus a SAM 3-inspired video segmentation pipeline (FastAPI, WebSockets, Redis) for object tracking across video frames.
+
+**Backend Engineering Intern — UTMverse** *(Jul 2025 – Nov 2025)*
 > REST APIs and Kubernetes deployments on Azure AKS for a UAV Traffic Management platform under ASTM F3548-21 compliance.
 
-**Cloud Intern — Minfy Technologies** *(2024)*
+**Cloud Intern — Minfy Technologies** *(Jun 2025, 1 month)*
 > Worked with AWS cloud services and Jira-based delivery workflows.
 
 ---
